@@ -61,7 +61,7 @@ class BaseSystemInfo {
    * Gets the base system information for the container that APM runs in.
    * @return The base system information for the container that APM runs in.
    */
-  ApmBaseSystemInfo GetApmBaseSystemInfo();
+  static ApmBaseSystemInfo GetApmBaseSystemInfo();
 };
 
 }  // namespace backend
