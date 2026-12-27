@@ -32,6 +32,7 @@ MainWindow::MainWindow(QWidget *parent) : QMainWindow(parent), ui(
     new Ui::MainWindow) {
   ui->setupUi(this);
   this->setMinimumSize(QSize(800, 600));
+  this->setWindowTitle("APM GUI");
 
   // Get APM base system info
   base_system_info_ = backend::BaseSystemInfo::GetApmBaseSystemInfo();

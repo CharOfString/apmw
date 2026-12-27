@@ -53,5 +53,6 @@ target_link_libraries(apmw
   Qt::Gui
   Qt::Widgets
   absl::log
+  absl::log_initialize
   absl::strings
 )

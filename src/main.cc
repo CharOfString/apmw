@@ -18,9 +18,13 @@
 
 #include <QApplication>
 
+#include <absl/log/initialize.h>
+
 #include "src/main_window/main_window.h"
 
 int main(int argc, char* argv[]) {
+  absl::InitializeLog();
+
   QApplication a(argc, argv);
 
   auto* main_window = new apmw::frontend::MainWindow();
