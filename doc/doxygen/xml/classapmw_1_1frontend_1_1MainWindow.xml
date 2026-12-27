@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classapmw_1_1frontend_1_1MainWindow" kind="class" language="C++" prot="public">
+    <compoundname>apmw::frontend::MainWindow</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">QMainWindow</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classapmw_1_1frontend_1_1MainWindow_1afd4118571763be7abbdf0f1c3f0b7872" prot="private" static="no" mutable="no">
+        <type>Ui::MainWindow *</type>
+        <definition>Ui::MainWindow* apmw::frontend::MainWindow::ui</definition>
+        <argsstring></argsstring>
+        <name>ui</name>
+        <qualifiedname>apmw::frontend::MainWindow::ui</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main_window/main_window.h" line="49" column="18" bodyfile="src/main_window/main_window.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classapmw_1_1frontend_1_1MainWindow_1ab0fa26c14c23f9b4a23d53dacb7d4214" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>apmw::frontend::MainWindow::MainWindow</definition>
+        <argsstring>(QWidget *parent=nullptr)</argsstring>
+        <name>MainWindow</name>
+        <qualifiedname>apmw::frontend::MainWindow::MainWindow</qualifiedname>
+        <param>
+          <type>QWidget *</type>
+          <declname>parent</declname>
+          <defval>nullptr</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The main window of apmw.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>parent</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Parent window of this window, defaulting to <computeroutput>nullptr</computeroutput>. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main_window/main_window.h" line="41" column="12" bodyfile="src/main_window/main_window.cc" bodystart="27" bodyend="30"/>
+      </memberdef>
+      <memberdef kind="function" id="classapmw_1_1frontend_1_1MainWindow_1aa70c7a833a7cf96a0bebeb58241d378a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>apmw::frontend::MainWindow::~MainWindow</definition>
+        <argsstring>() override</argsstring>
+        <name>~MainWindow</name>
+        <qualifiedname>apmw::frontend::MainWindow::~MainWindow</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The destructor of apmw main window. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main_window/main_window.h" line="46" column="3" bodyfile="src/main_window/main_window.cc" bodystart="33" bodyend="35"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>QMainWindow</label>
+      </node>
+      <node id="1">
+        <label>apmw::frontend::MainWindow</label>
+        <link refid="classapmw_1_1frontend_1_1MainWindow"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>QMainWindow</label>
+      </node>
+      <node id="1">
+        <label>apmw::frontend::MainWindow</label>
+        <link refid="classapmw_1_1frontend_1_1MainWindow"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="src/main_window/main_window.h" line="33" column="1" bodyfile="src/main_window/main_window.h" bodystart="33" bodyend="50"/>
+    <listofallmembers>
+      <member refid="classapmw_1_1frontend_1_1MainWindow_1ab0fa26c14c23f9b4a23d53dacb7d4214" prot="public" virt="non-virtual"><scope>apmw::frontend::MainWindow</scope><name>MainWindow</name></member>
+      <member refid="classapmw_1_1frontend_1_1MainWindow_1afd4118571763be7abbdf0f1c3f0b7872" prot="private" virt="non-virtual"><scope>apmw::frontend::MainWindow</scope><name>ui</name></member>
+      <member refid="classapmw_1_1frontend_1_1MainWindow_1aa70c7a833a7cf96a0bebeb58241d378a" prot="public" virt="non-virtual"><scope>apmw::frontend::MainWindow</scope><name>~MainWindow</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

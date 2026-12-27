@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classapmw_1_1utils_1_1Cat" kind="class" language="C++" prot="public">
+    <compoundname>apmw::utils::Cat</compoundname>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classapmw_1_1utils_1_1Cat_1a07544837f01e484ba3564b5f9e32f537" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>apmw::utils::Cat::Cat</definition>
+        <argsstring>()=default</argsstring>
+        <name>Cat</name>
+        <qualifiedname>apmw::utils::Cat::Cat</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The default constructor of the class. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/utils/cat/cat.h" line="32" column="12"/>
+      </memberdef>
+      <memberdef kind="function" id="classapmw_1_1utils_1_1Cat_1a7559061d44745f646b449b95a6077015" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type></type>
+        <definition>virtual apmw::utils::Cat::~Cat</definition>
+        <argsstring>()=default</argsstring>
+        <name>~Cat</name>
+        <qualifiedname>apmw::utils::Cat::~Cat</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The default destructor of the class. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/utils/cat/cat.h" line="37" column="11"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classapmw_1_1utils_1_1Cat_1ad9e0d8a309a5ab2af09069d17151d960" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>QStringList</type>
+        <definition>QStringList apmw::utils::Cat::CatFile</definition>
+        <argsstring>(const QString &amp;path)</argsstring>
+        <name>CatFile</name>
+        <qualifiedname>apmw::utils::Cat::CatFile</qualifiedname>
+        <param>
+          <type>const QString &amp;</type>
+          <declname>path</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Gets all lines from a file.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>path</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The path to the file. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>All lines out of a file. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/utils/cat/cat.h" line="45" column="22" bodyfile="src/utils/cat/cat.cc" bodystart="31" bodyend="61"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/utils/cat/cat.h" line="27" column="1" bodyfile="src/utils/cat/cat.h" bodystart="27" bodyend="46"/>
+    <listofallmembers>
+      <member refid="classapmw_1_1utils_1_1Cat_1a07544837f01e484ba3564b5f9e32f537" prot="public" virt="non-virtual"><scope>apmw::utils::Cat</scope><name>Cat</name></member>
+      <member refid="classapmw_1_1utils_1_1Cat_1ad9e0d8a309a5ab2af09069d17151d960" prot="public" virt="non-virtual"><scope>apmw::utils::Cat</scope><name>CatFile</name></member>
+      <member refid="classapmw_1_1utils_1_1Cat_1a7559061d44745f646b449b95a6077015" prot="public" virt="virtual"><scope>apmw::utils::Cat</scope><name>~Cat</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

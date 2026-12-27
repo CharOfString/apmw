@@ -1,2 +1,5 @@
 # Exclude vendored libraries from language statistics
 lib/abseil-cpp/* linguist-vendored
+
+# Exclude generated documentations from language statistics
+doc/doxygen/* linguist-vendored

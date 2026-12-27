@@ -1,0 +1,23 @@
+var NAVTREEINDEX0 =
+{
+"annotated.html":[0,0],
+"cat_8h_source.html":[1,0,0,1,0,0],
+"classapmw_1_1frontend_1_1MainWindow.html":[0,0,0,0,0],
+"classapmw_1_1frontend_1_1MainWindow.html#aa70c7a833a7cf96a0bebeb58241d378a":[0,0,0,0,0,1],
+"classapmw_1_1frontend_1_1MainWindow.html#ab0fa26c14c23f9b4a23d53dacb7d4214":[0,0,0,0,0,0],
+"classapmw_1_1utils_1_1Cat.html":[0,0,0,1,0],
+"classapmw_1_1utils_1_1Cat.html#a07544837f01e484ba3564b5f9e32f537":[0,0,0,1,0,0],
+"classapmw_1_1utils_1_1Cat.html#a7559061d44745f646b449b95a6077015":[0,0,0,1,0,1],
+"classes.html":[0,1],
+"dir_313caf1132e152dd9b58bea13a4052ca.html":[1,0,0,1],
+"dir_585c6b42044a8dad7dcf7bba5369940e.html":[1,0,0,1,0],
+"dir_68267d1309a1af8e8297ef4c3efbcdba.html":[1,0,0],
+"dir_d7aa78c92410ce323dfd785d27fe46f4.html":[1,0,0,0],
+"files.html":[1,0],
+"functions.html":[0,3,0],
+"functions_func.html":[0,3,1],
+"hierarchy.html":[0,2],
+"index.html":[],
+"main__window_8h_source.html":[1,0,0,0,0],
+"pages.html":[]
+};

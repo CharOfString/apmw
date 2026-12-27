@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.18.0" xml:lang="en-US">
+  <compound refid="classapmw_1_1utils_1_1Cat" kind="class"><name>apmw::utils::Cat</name>
+    <member refid="classapmw_1_1utils_1_1Cat_1a07544837f01e484ba3564b5f9e32f537" kind="function"><name>Cat</name></member>
+    <member refid="classapmw_1_1utils_1_1Cat_1a7559061d44745f646b449b95a6077015" kind="function"><name>~Cat</name></member>
+    <member refid="classapmw_1_1utils_1_1Cat_1ad9e0d8a309a5ab2af09069d17151d960" kind="function"><name>CatFile</name></member>
+  </compound>
+  <compound refid="classapmw_1_1frontend_1_1MainWindow" kind="class"><name>apmw::frontend::MainWindow</name>
+    <member refid="classapmw_1_1frontend_1_1MainWindow_1afd4118571763be7abbdf0f1c3f0b7872" kind="variable"><name>ui</name></member>
+    <member refid="classapmw_1_1frontend_1_1MainWindow_1ab0fa26c14c23f9b4a23d53dacb7d4214" kind="function"><name>MainWindow</name></member>
+    <member refid="classapmw_1_1frontend_1_1MainWindow_1aa70c7a833a7cf96a0bebeb58241d378a" kind="function"><name>~MainWindow</name></member>
+  </compound>
+  <compound refid="namespaceapmw" kind="namespace"><name>apmw</name>
+  </compound>
+  <compound refid="namespaceapmw_1_1frontend" kind="namespace"><name>apmw::frontend</name>
+  </compound>
+  <compound refid="namespaceapmw_1_1frontend_1_1Ui" kind="namespace"><name>apmw::frontend::Ui</name>
+  </compound>
+  <compound refid="namespaceapmw_1_1utils" kind="namespace"><name>apmw::utils</name>
+  </compound>
+  <compound refid="README_8md" kind="file"><name>README.md</name>
+  </compound>
+  <compound refid="main_8cc" kind="file"><name>main.cc</name>
+    <member refid="main_8cc_1a0ddf1224851353fc92bfbff6f499fa97" kind="function"><name>main</name></member>
+  </compound>
+  <compound refid="main__window_8cc" kind="file"><name>main_window.cc</name>
+  </compound>
+  <compound refid="main__window_8h" kind="file"><name>main_window.h</name>
+  </compound>
+  <compound refid="cat_8cc" kind="file"><name>cat.cc</name>
+  </compound>
+  <compound refid="cat_8h" kind="file"><name>cat.h</name>
+  </compound>
+  <compound refid="dir_585c6b42044a8dad7dcf7bba5369940e" kind="dir"><name>src/utils/cat</name>
+  </compound>
+  <compound refid="dir_d7aa78c92410ce323dfd785d27fe46f4" kind="dir"><name>src/main_window</name>
+  </compound>
+  <compound refid="dir_68267d1309a1af8e8297ef4c3efbcdba" kind="dir"><name>src</name>
+  </compound>
+  <compound refid="dir_313caf1132e152dd9b58bea13a4052ca" kind="dir"><name>src/utils</name>
+  </compound>
+  <compound refid="indexpage" kind="page"><name>index</name>
+  </compound>
+</doxygenindex>
