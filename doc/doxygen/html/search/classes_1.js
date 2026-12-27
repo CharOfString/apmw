@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['mainwindow_0',['MainWindow',['../classapmw_1_1frontend_1_1MainWindow.html',1,'apmw::frontend']]]
+  ['basesysteminfo_0',['BaseSystemInfo',['../classapmw_1_1backend_1_1BaseSystemInfo.html',1,'apmw::backend']]]
 ];

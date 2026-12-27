@@ -2,12 +2,13 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
   <compounddef id="namespaceapmw" kind="namespace" language="C++">
     <compoundname>apmw</compoundname>
+    <innernamespace refid="namespaceapmw_1_1backend">apmw::backend</innernamespace>
     <innernamespace refid="namespaceapmw_1_1frontend">apmw::frontend</innernamespace>
     <innernamespace refid="namespaceapmw_1_1utils">apmw::utils</innernamespace>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="src/main_window/main_window.cc" line="23" column="1"/>
+    <location file="src/backend/base_system_info/base_system_info.cc" line="29" column="1"/>
   </compounddef>
 </doxygen>

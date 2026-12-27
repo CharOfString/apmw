@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="namespaceapmw_1_1backend" kind="namespace" language="C++">
+    <compoundname>apmw::backend</compoundname>
+    <innerclass refid="structapmw_1_1backend_1_1ApmBaseSystemInfo" prot="public">apmw::backend::ApmBaseSystemInfo</innerclass>
+    <innerclass refid="classapmw_1_1backend_1_1BaseSystemInfo" prot="public">apmw::backend::BaseSystemInfo</innerclass>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="base__system__info_8h_1a845fbc4335fe36517e1fea1060770115" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>std::string_view</type>
+        <definition>std::string_view apmw::backend::kApmOsReleasePath</definition>
+        <argsstring></argsstring>
+        <name>kApmOsReleasePath</name>
+        <qualifiedname>apmw::backend::kApmOsReleasePath</qualifiedname>
+        <initializer>                                             =
+&quot;/var/lib/apm/apm/files/ace-env/etc/os-release&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/backend/base_system_info/base_system_info.h" line="29" column="28" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/backend/base_system_info/base_system_info.cc" line="30" column="1"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,210 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="structapmw_1_1backend_1_1ApmBaseSystemInfo" kind="struct" language="C++" prot="public">
+    <compoundname>apmw::backend::ApmBaseSystemInfo</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a04adc5f02603d9710390db5f27283a6d" prot="public" static="no" mutable="no">
+        <type>QString</type>
+        <definition>QString apmw::backend::ApmBaseSystemInfo::pretty_name</definition>
+        <argsstring></argsstring>
+        <name>pretty_name</name>
+        <qualifiedname>apmw::backend::ApmBaseSystemInfo::pretty_name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/backend/base_system_info/base_system_info.h" line="33" column="11" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a704ca158d9bdf689995a2e039c89a1fb" prot="public" static="no" mutable="no">
+        <type>QString</type>
+        <definition>QString apmw::backend::ApmBaseSystemInfo::name</definition>
+        <argsstring></argsstring>
+        <name>name</name>
+        <qualifiedname>apmw::backend::ApmBaseSystemInfo::name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/backend/base_system_info/base_system_info.h" line="34" column="11" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a2097be9855450f5fc804722763e1daeb" prot="public" static="no" mutable="no">
+        <type>QString</type>
+        <definition>QString apmw::backend::ApmBaseSystemInfo::version_id</definition>
+        <argsstring></argsstring>
+        <name>version_id</name>
+        <qualifiedname>apmw::backend::ApmBaseSystemInfo::version_id</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/backend/base_system_info/base_system_info.h" line="35" column="11" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a7a1dfa1ae27e864d9b4517db088b5a85" prot="public" static="no" mutable="no">
+        <type>QString</type>
+        <definition>QString apmw::backend::ApmBaseSystemInfo::version</definition>
+        <argsstring></argsstring>
+        <name>version</name>
+        <qualifiedname>apmw::backend::ApmBaseSystemInfo::version</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/backend/base_system_info/base_system_info.h" line="36" column="11" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a78d17df12adb191b5873687a373465be" prot="public" static="no" mutable="no">
+        <type>QString</type>
+        <definition>QString apmw::backend::ApmBaseSystemInfo::version_codename</definition>
+        <argsstring></argsstring>
+        <name>version_codename</name>
+        <qualifiedname>apmw::backend::ApmBaseSystemInfo::version_codename</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/backend/base_system_info/base_system_info.h" line="37" column="11" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structapmw_1_1backend_1_1ApmBaseSystemInfo_1ab47c1ce6ba3de13fcb936ca202cdc01f" prot="public" static="no" mutable="no">
+        <type>QString</type>
+        <definition>QString apmw::backend::ApmBaseSystemInfo::id</definition>
+        <argsstring></argsstring>
+        <name>id</name>
+        <qualifiedname>apmw::backend::ApmBaseSystemInfo::id</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/backend/base_system_info/base_system_info.h" line="38" column="11" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a52c56660d21e703d92d7ec3cfb1699ed" prot="public" static="no" mutable="no">
+        <type>QString</type>
+        <definition>QString apmw::backend::ApmBaseSystemInfo::id_like</definition>
+        <argsstring></argsstring>
+        <name>id_like</name>
+        <qualifiedname>apmw::backend::ApmBaseSystemInfo::id_like</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/backend/base_system_info/base_system_info.h" line="39" column="11" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structapmw_1_1backend_1_1ApmBaseSystemInfo_1ac43a103b6037c18813dcad228876179a" prot="public" static="no" mutable="no">
+        <type>QString</type>
+        <definition>QString apmw::backend::ApmBaseSystemInfo::home_url</definition>
+        <argsstring></argsstring>
+        <name>home_url</name>
+        <qualifiedname>apmw::backend::ApmBaseSystemInfo::home_url</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/backend/base_system_info/base_system_info.h" line="40" column="11" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a240c6111732abae3b701b119b7ebe33f" prot="public" static="no" mutable="no">
+        <type>QString</type>
+        <definition>QString apmw::backend::ApmBaseSystemInfo::support_url</definition>
+        <argsstring></argsstring>
+        <name>support_url</name>
+        <qualifiedname>apmw::backend::ApmBaseSystemInfo::support_url</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/backend/base_system_info/base_system_info.h" line="41" column="11" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a9f6f746888c49a72e581de270bd3a4c2" prot="public" static="no" mutable="no">
+        <type>QString</type>
+        <definition>QString apmw::backend::ApmBaseSystemInfo::bug_report_url</definition>
+        <argsstring></argsstring>
+        <name>bug_report_url</name>
+        <qualifiedname>apmw::backend::ApmBaseSystemInfo::bug_report_url</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/backend/base_system_info/base_system_info.h" line="42" column="11" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structapmw_1_1backend_1_1ApmBaseSystemInfo_1ac275e905ed83f41c7db41064f75b8695" prot="public" static="no" mutable="no">
+        <type>QString</type>
+        <definition>QString apmw::backend::ApmBaseSystemInfo::privacy_policy_url</definition>
+        <argsstring></argsstring>
+        <name>privacy_policy_url</name>
+        <qualifiedname>apmw::backend::ApmBaseSystemInfo::privacy_policy_url</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/backend/base_system_info/base_system_info.h" line="43" column="11" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structapmw_1_1backend_1_1ApmBaseSystemInfo_1aaed2086416b4c90cfcb0fd281a654fe7" prot="public" static="no" mutable="no">
+        <type>QString</type>
+        <definition>QString apmw::backend::ApmBaseSystemInfo::ubuntu_codename</definition>
+        <argsstring></argsstring>
+        <name>ubuntu_codename</name>
+        <qualifiedname>apmw::backend::ApmBaseSystemInfo::ubuntu_codename</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/backend/base_system_info/base_system_info.h" line="44" column="11" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structapmw_1_1backend_1_1ApmBaseSystemInfo_1ad33c6773a73b4a048e0da0e8f3d601b7" prot="public" static="no" mutable="no">
+        <type>QString</type>
+        <definition>QString apmw::backend::ApmBaseSystemInfo::logo</definition>
+        <argsstring></argsstring>
+        <name>logo</name>
+        <qualifiedname>apmw::backend::ApmBaseSystemInfo::logo</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/backend/base_system_info/base_system_info.h" line="45" column="11" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/backend/base_system_info/base_system_info.h" line="32" column="1" bodyfile="src/backend/base_system_info/base_system_info.h" bodystart="32" bodyend="46"/>
+    <listofallmembers>
+      <member refid="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a9f6f746888c49a72e581de270bd3a4c2" prot="public" virt="non-virtual"><scope>apmw::backend::ApmBaseSystemInfo</scope><name>bug_report_url</name></member>
+      <member refid="structapmw_1_1backend_1_1ApmBaseSystemInfo_1ac43a103b6037c18813dcad228876179a" prot="public" virt="non-virtual"><scope>apmw::backend::ApmBaseSystemInfo</scope><name>home_url</name></member>
+      <member refid="structapmw_1_1backend_1_1ApmBaseSystemInfo_1ab47c1ce6ba3de13fcb936ca202cdc01f" prot="public" virt="non-virtual"><scope>apmw::backend::ApmBaseSystemInfo</scope><name>id</name></member>
+      <member refid="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a52c56660d21e703d92d7ec3cfb1699ed" prot="public" virt="non-virtual"><scope>apmw::backend::ApmBaseSystemInfo</scope><name>id_like</name></member>
+      <member refid="structapmw_1_1backend_1_1ApmBaseSystemInfo_1ad33c6773a73b4a048e0da0e8f3d601b7" prot="public" virt="non-virtual"><scope>apmw::backend::ApmBaseSystemInfo</scope><name>logo</name></member>
+      <member refid="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a704ca158d9bdf689995a2e039c89a1fb" prot="public" virt="non-virtual"><scope>apmw::backend::ApmBaseSystemInfo</scope><name>name</name></member>
+      <member refid="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a04adc5f02603d9710390db5f27283a6d" prot="public" virt="non-virtual"><scope>apmw::backend::ApmBaseSystemInfo</scope><name>pretty_name</name></member>
+      <member refid="structapmw_1_1backend_1_1ApmBaseSystemInfo_1ac275e905ed83f41c7db41064f75b8695" prot="public" virt="non-virtual"><scope>apmw::backend::ApmBaseSystemInfo</scope><name>privacy_policy_url</name></member>
+      <member refid="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a240c6111732abae3b701b119b7ebe33f" prot="public" virt="non-virtual"><scope>apmw::backend::ApmBaseSystemInfo</scope><name>support_url</name></member>
+      <member refid="structapmw_1_1backend_1_1ApmBaseSystemInfo_1aaed2086416b4c90cfcb0fd281a654fe7" prot="public" virt="non-virtual"><scope>apmw::backend::ApmBaseSystemInfo</scope><name>ubuntu_codename</name></member>
+      <member refid="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a7a1dfa1ae27e864d9b4517db088b5a85" prot="public" virt="non-virtual"><scope>apmw::backend::ApmBaseSystemInfo</scope><name>version</name></member>
+      <member refid="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a78d17df12adb191b5873687a373465be" prot="public" virt="non-virtual"><scope>apmw::backend::ApmBaseSystemInfo</scope><name>version_codename</name></member>
+      <member refid="structapmw_1_1backend_1_1ApmBaseSystemInfo_1a2097be9855450f5fc804722763e1daeb" prot="public" virt="non-virtual"><scope>apmw::backend::ApmBaseSystemInfo</scope><name>version_id</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

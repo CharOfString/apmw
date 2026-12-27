@@ -3,6 +3,7 @@
   <compounddef id="cat_8h" kind="file" language="C++">
     <compoundname>cat.h</compoundname>
     <includes local="no">QStringList</includes>
+    <includedby refid="base__system__info_8cc" local="yes">src/backend/base_system_info/base_system_info.cc</includedby>
     <includedby refid="cat_8cc" local="yes">src/utils/cat/cat.cc</includedby>
     <incdepgraph>
       <node id="1">

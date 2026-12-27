@@ -3,8 +3,17 @@
   <compounddef id="main_8cc" kind="file" language="C++">
     <compoundname>main.cc</compoundname>
     <includes local="no">QApplication</includes>
+    <includes local="no">absl/log/initialize.h</includes>
     <includes refid="main__window_8h" local="yes">src/main_window/main_window.h</includes>
     <incdepgraph>
+      <node id="8">
+        <label>src/backend/base_system_info/base_system_info.h</label>
+        <link refid="base__system__info_8h_source"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
       <node id="1">
         <label>src/main.cc</label>
         <link refid="main_8cc"/>
@@ -12,18 +21,41 @@
         </childnode>
         <childnode refid="3" relation="include">
         </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
       </node>
-      <node id="3">
+      <node id="4">
         <label>src/main_window/main_window.h</label>
         <link refid="main__window_8h_source"/>
-        <childnode refid="4" relation="include">
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
         </childnode>
       </node>
       <node id="2">
         <label>QApplication</label>
       </node>
-      <node id="4">
+      <node id="5">
         <label>QMainWindow</label>
+      </node>
+      <node id="9">
+        <label>QString</label>
+      </node>
+      <node id="6">
+        <label>QTableWidgetItem</label>
+      </node>
+      <node id="3">
+        <label>absl/log/initialize.h</label>
+      </node>
+      <node id="10">
+        <label>absl/strings/string_view.h</label>
+      </node>
+      <node id="7">
+        <label>utility</label>
       </node>
     </incdepgraph>
     <sectiondef kind="func">
@@ -47,7 +79,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/main.cc" line="23" column="5" bodyfile="src/main.cc" bodystart="23" bodyend="30"/>
+        <location file="src/main.cc" line="25" column="5" bodyfile="src/main.cc" bodystart="25" bodyend="34"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -75,16 +107,20 @@
 <codeline lineno="18"><highlight class="normal"></highlight></codeline>
 <codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;QApplication&gt;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="20"><highlight class="normal"></highlight></codeline>
-<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;src/main_window/main_window.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;absl/log/initialize.h&gt;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="22"><highlight class="normal"></highlight></codeline>
-<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>main(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>argc,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>argv[])<sp/>{</highlight></codeline>
-<codeline lineno="24"><highlight class="normal"><sp/><sp/>QApplication<sp/>a(argc,<sp/>argv);</highlight></codeline>
-<codeline lineno="25"><highlight class="normal"></highlight></codeline>
-<codeline lineno="26"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>main_window<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classapmw_1_1frontend_1_1MainWindow" kindref="compound">apmw::frontend::MainWindow</ref>();</highlight></codeline>
-<codeline lineno="27"><highlight class="normal"><sp/><sp/>main_window-&gt;show();</highlight></codeline>
-<codeline lineno="28"><highlight class="normal"></highlight></codeline>
-<codeline lineno="29"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>QApplication::exec();</highlight></codeline>
-<codeline lineno="30"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;src/main_window/main_window.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>main(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>argc,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>argv[])<sp/>{</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/>absl::InitializeLog();</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/>QApplication<sp/>a(argc,<sp/>argv);</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>main_window<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classapmw_1_1frontend_1_1MainWindow" kindref="compound">apmw::frontend::MainWindow</ref>();</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/>main_window-&gt;show();</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>QApplication::exec();</highlight></codeline>
+<codeline lineno="34"><highlight class="normal">}</highlight></codeline>
     </programlisting>
     <location file="src/main.cc"/>
   </compounddef>

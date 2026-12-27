@@ -64,7 +64,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/utils/cat/cat.h" line="45" column="22" bodyfile="src/utils/cat/cat.cc" bodystart="31" bodyend="61"/>
+        <location file="src/utils/cat/cat.h" line="45" column="22" bodyfile="src/utils/cat/cat.cc" bodystart="32" bodyend="62"/>
       </memberdef>
     </sectiondef>
     <briefdescription>

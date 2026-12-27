@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['_7ecat_0',['~Cat',['../classapmw_1_1utils_1_1Cat.html#a7559061d44745f646b449b95a6077015',1,'apmw::utils::Cat']]],
-  ['_7emainwindow_1',['~MainWindow',['../classapmw_1_1frontend_1_1MainWindow.html#aa70c7a833a7cf96a0bebeb58241d378a',1,'apmw::frontend::MainWindow']]]
+  ['enhancedstrings_0',['EnhancedStrings',['../classapmw_1_1utils_1_1EnhancedStrings.html#a9f1ec4f88581332cd8a787c8754d8f5d',1,'apmw::utils::EnhancedStrings']]]
 ];

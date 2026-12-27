@@ -1,0 +1,66 @@
+\doxysection{base\+\_\+system\+\_\+info.\+h}
+\hypertarget{base__system__info_8h_source}{}\label{base__system__info_8h_source}\index{src/backend/base\_system\_info/base\_system\_info.h@{src/backend/base\_system\_info/base\_system\_info.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{/*\ Copyright\ (C)\ 2026\ CharOfString\ <root@charofstring.cc>}}
+\DoxyCodeLine{00002\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00003\ \textcolor{comment}{\ *\ This\ program\ is\ free\ software:\ you\ can\ redistribute\ it\ and/or\ modify\ it}}
+\DoxyCodeLine{00004\ \textcolor{comment}{\ *\ under\ the\ terms\ of\ the\ GNU\ General\ Public\ License\ as\ published\ by\ the\ Free}}
+\DoxyCodeLine{00005\ \textcolor{comment}{\ *\ Software\ Foundation,\ either\ version\ 3\ of\ the\ License,\ or\ (at\ your\ option)}}
+\DoxyCodeLine{00006\ \textcolor{comment}{\ *\ any\ later\ version.}}
+\DoxyCodeLine{00007\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00008\ \textcolor{comment}{\ *\ This\ program\ is\ distributed\ in\ the\ hope\ that\ it\ will\ be\ useful,\ but\ WITHOUT}}
+\DoxyCodeLine{00009\ \textcolor{comment}{\ *\ ANY\ WARRANTY;\ without\ even\ the\ implied\ warranty\ of\ MERCHANTABILITY\ or}}
+\DoxyCodeLine{00010\ \textcolor{comment}{\ *\ FITNESS\ FOR\ A\ PARTICULAR\ PURPOSE.\ See\ the\ GNU\ General\ Public\ License\ for}}
+\DoxyCodeLine{00011\ \textcolor{comment}{\ *\ more\ details.}}
+\DoxyCodeLine{00012\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00013\ \textcolor{comment}{\ *\ You\ should\ have\ received\ a\ copy\ of\ the\ GNU\ General\ Public\ License\ along\ with}}
+\DoxyCodeLine{00014\ \textcolor{comment}{\ *\ this\ program.\ If\ not,\ see\ <https://www.gnu.org/licenses/>.}}
+\DoxyCodeLine{00015\ \textcolor{comment}{\ *\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00016\ \textcolor{comment}{\ *\ APM\ base\ system\ information\ getter.}}
+\DoxyCodeLine{00017\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \textcolor{preprocessor}{\#ifndef\ BACKEND\_BASE\_SYSTEM\_INFO\_BASE\_SYSTEM\_INFO\_H\_}}
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#define\ BACKEND\_BASE\_SYSTEM\_INFO\_BASE\_SYSTEM\_INFO\_H\_}}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \textcolor{preprocessor}{\#include\ <QString>}}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \textcolor{preprocessor}{\#include\ <absl/strings/string\_view.h>}}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \textcolor{keyword}{namespace\ }apmw\ \{}
+\DoxyCodeLine{00027\ \textcolor{keyword}{namespace\ }backend\ \{}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00029\ \textcolor{keyword}{constexpr}\ std::string\_view\ kApmOsReleasePath\ =}
+\DoxyCodeLine{00030\ \textcolor{stringliteral}{"{}/var/lib/apm/apm/files/ace-\/env/etc/os-\/release"{}};}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00032\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structapmw_1_1backend_1_1ApmBaseSystemInfo}{ApmBaseSystemInfo}}\ \{}
+\DoxyCodeLine{00033\ \ \ QString\ pretty\_name;}
+\DoxyCodeLine{00034\ \ \ QString\ name;}
+\DoxyCodeLine{00035\ \ \ QString\ version\_id;}
+\DoxyCodeLine{00036\ \ \ QString\ version;}
+\DoxyCodeLine{00037\ \ \ QString\ version\_codename;}
+\DoxyCodeLine{00038\ \ \ QString\ id;}
+\DoxyCodeLine{00039\ \ \ QString\ id\_like;}
+\DoxyCodeLine{00040\ \ \ QString\ home\_url;}
+\DoxyCodeLine{00041\ \ \ QString\ support\_url;}
+\DoxyCodeLine{00042\ \ \ QString\ bug\_report\_url;}
+\DoxyCodeLine{00043\ \ \ QString\ privacy\_policy\_url;}
+\DoxyCodeLine{00044\ \ \ QString\ ubuntu\_codename;\ \ \textcolor{comment}{//\ For\ Ubuntu\ based\ AmberCE\ only.}}
+\DoxyCodeLine{00045\ \ \ QString\ logo;}
+\DoxyCodeLine{00046\ \};}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00048\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classapmw_1_1backend_1_1BaseSystemInfo_a70a364158f2c7958f27f704774a20f52}{BaseSystemInfo}}\ \{}
+\DoxyCodeLine{00049\ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00053\ \ \ \doxymbox{\hyperlink{classapmw_1_1backend_1_1BaseSystemInfo_a70a364158f2c7958f27f704774a20f52}{BaseSystemInfo}}()\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00058\ \ \ \doxymbox{\hyperlink{classapmw_1_1backend_1_1BaseSystemInfo_a7c96bf9cafb83f0921f4c9ee74934619}{\string~BaseSystemInfo}}()\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00064\ \ \ \textcolor{keyword}{static}\ \doxymbox{\hyperlink{structapmw_1_1backend_1_1ApmBaseSystemInfo}{ApmBaseSystemInfo}}\ \doxymbox{\hyperlink{classapmw_1_1backend_1_1BaseSystemInfo_aba537466563236a10664cba3b792719a}{GetApmBaseSystemInfo}}();}
+\DoxyCodeLine{00065\ \};}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00067\ \}\ \ \textcolor{comment}{//\ namespace\ backend}}
+\DoxyCodeLine{00068\ \}\ \ \textcolor{comment}{//\ namespace\ apmw}}
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00070\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ BACKEND\_BASE\_SYSTEM\_INFO\_BASE\_SYSTEM\_INFO\_H\_}}
+
+\end{DoxyCode}

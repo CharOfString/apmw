@@ -1,0 +1,52 @@
+.TH "apmw::utils::EnhancedStrings" 3 "Version 1.0.0" "APMW" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+apmw::utils::EnhancedStrings
+.SH SYNOPSIS
+.br
+.PP
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBEnhancedStrings\fP ()=delete"
+.br
+.ti -1c
+.RI "virtual \fB~EnhancedStrings\fP ()=delete"
+.br
+.in -1c
+.SS "Static Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "static QString \fBStripQStringWhitespaceAndQuotes\fP (QString str)"
+.br
+.in -1c
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "apmw::utils::EnhancedStrings::EnhancedStrings ()\fR [explicit]\fP, \fR [delete]\fP"
+Prohibit the caller to call the default constructor\&. 
+.SS "virtual apmw::utils::EnhancedStrings::~EnhancedStrings ()\fR [virtual]\fP, \fR [delete]\fP"
+Prohibit the caller to call the default destructor\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "QString apmw::utils::EnhancedStrings::StripQStringWhitespaceAndQuotes (QString str)\fR [static]\fP"
+Strips the whitespaces and quotation marks on the start and ending of a QString\&.
+
+.PP
+\fBParameters\fP
+.RS 4
+\fIstr\fP The target QString\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+A sanitized QString\&. 
+.RE
+.PP
+
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for APMW from the source code\&.

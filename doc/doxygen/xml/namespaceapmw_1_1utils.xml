@@ -3,6 +3,7 @@
   <compounddef id="namespaceapmw_1_1utils" kind="namespace" language="C++">
     <compoundname>apmw::utils</compoundname>
     <innerclass refid="classapmw_1_1utils_1_1Cat" prot="public">apmw::utils::Cat</innerclass>
+    <innerclass refid="classapmw_1_1utils_1_1EnhancedStrings" prot="public">apmw::utils::EnhancedStrings</innerclass>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
