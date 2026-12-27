@@ -31,6 +31,15 @@ find_package(Qt6 COMPONENTS
 
 add_executable(apmw
   src/main.cc
+  src/main_window/main_window.cpp
+  src/main_window/main_window.h
+  src/main_window/main_window.ui
+  src/utils/cat/cat.cc
+  src/utils/cat/cat.h
+)
+
+target_include_directories(apmw PRIVATE
+  ./
 )
 
 target_link_libraries(apmw
