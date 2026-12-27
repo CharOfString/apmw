@@ -24,6 +24,7 @@
 
 #include "src/backend/base_system_info/base_system_info.h"
 #include "src/utils/cat/cat.h"
+#include "src/utils/enhanced_strings/enhanced_strings.h"
 
 namespace apmw {
 namespace backend {
@@ -56,54 +57,67 @@ ApmBaseSystemInfo BaseSystemInfo::GetApmBaseSystemInfo() {
     if (key == "PRETTY_NAME") {
       LOG(INFO) << absl::StrCat("Get system pretty name: ", value.toStdString(),
                                 ".");
-      result_gen.pretty_name = value;
+      result_gen.pretty_name =
+          utils::EnhancedStrings::StripQStringWhitespaceAndQuotes(value);
     } else if (key == "NAME") {
       LOG(INFO) << absl::StrCat("Get system name: ", value.toStdString(), ".");
-      result_gen.name = value;
+      result_gen.name =
+          utils::EnhancedStrings::StripQStringWhitespaceAndQuotes(value);
     } else if (key == "VERSION_ID") {
       LOG(INFO) << absl::StrCat("Get system version ID: ", value.toStdString(),
                            ".");
-      result_gen.version_id = value;
+      result_gen.version_id =
+          utils::EnhancedStrings::StripQStringWhitespaceAndQuotes(value);
     } else if (key == "VERSION") {
       LOG(INFO) << absl::StrCat("Get system version: ", value.toStdString(),
                            ".");
-      result_gen.version = value;
+      result_gen.version =
+          utils::EnhancedStrings::StripQStringWhitespaceAndQuotes(value);
     } else if (key == "VERSION_CODENAME") {
       LOG(INFO) << absl::StrCat("Get system code name: ", value.toStdString(),
                            ".");
-      result_gen.version_codename = value;
+      result_gen.version_codename =
+          utils::EnhancedStrings::StripQStringWhitespaceAndQuotes(value);
     } else if (key == "ID") {
       LOG(INFO) << absl::StrCat("Get system ID: ", value.toStdString(),
                            ".");
-      result_gen.id = value;
+      result_gen.id =
+          utils::EnhancedStrings::StripQStringWhitespaceAndQuotes(value);
     } else if (key == "ID_LIKE") {
       LOG(INFO) << absl::StrCat("Get system ID like: ", value.toStdString(),
                            ".");
-      result_gen.id_like = value;
+      result_gen.id_like =
+          utils::EnhancedStrings::StripQStringWhitespaceAndQuotes(value);
     } else if (key == "HOME_URL") {
       LOG(INFO) << absl::StrCat("Get system home URL: ", value.toStdString(),
                            ".");
-      result_gen.home_url = value;
+      result_gen.home_url =
+          utils::EnhancedStrings::StripQStringWhitespaceAndQuotes(value);
     } else if (key == "SUPPORT_URL") {
       LOG(INFO) << absl::StrCat("Get system support URL: ", value.toStdString(),
                            ".");
-      result_gen.support_url = value;
+      result_gen.support_url =
+          utils::EnhancedStrings::StripQStringWhitespaceAndQuotes(value);
     } else if (key == "BUG_REPORT_URL") {
       LOG(INFO) << absl::StrCat("Get system bug report URL: ",
                                 value.toStdString(), ".");
-      result_gen.bug_report_url = value;
+      result_gen.bug_report_url =
+          utils::EnhancedStrings::StripQStringWhitespaceAndQuotes(value);
     } else if (key == "PRIVACY_POLICY_URL") {
       LOG(INFO) << absl::StrCat("Get system privacy policy URL: ",
                                 value.toStdString(), ".");
-      result_gen.privacy_policy_url = value;
+      result_gen.privacy_policy_url =
+          utils::EnhancedStrings::StripQStringWhitespaceAndQuotes(value);
     } else if (key == "UBUNTU_CODENAME") {
       LOG(INFO) << absl::StrCat("Get Ubuntu code name: ", value.toStdString(),
                            ".");
-      result_gen.ubuntu_codename = value;
+      result_gen.ubuntu_codename =
+          utils::EnhancedStrings::StripQStringWhitespaceAndQuotes(value);
     } else if (key == "LOGO") {
       LOG(INFO) << absl::StrCat("Get system logo: ", value.toStdString(),
                            ".");
-      result_gen.logo = value;
+      result_gen.logo =
+          utils::EnhancedStrings::StripQStringWhitespaceAndQuotes(value);
     } else {
       LOG(WARNING) << absl::StrCat("Unknown key '", key.toStdString(),
                                           "'. The above key will be omitted.");
