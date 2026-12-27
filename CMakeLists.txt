@@ -33,7 +33,7 @@ include(cmake/handle_abseil.cmake)
 
 add_executable(apmw
   src/main.cc
-  src/main_window/main_window.cpp
+  src/main_window/main_window.cc
   src/main_window/main_window.h
   src/main_window/main_window.ui
   src/utils/cat/cat.cc
