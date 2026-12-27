@@ -28,6 +28,7 @@
 namespace apmw {
 namespace utils {
 
+// Gets all lines from a file.
 QStringList Cat::CatFile(const QString& path) {
   QStringList result_gen;
   if (path.isEmpty()) {

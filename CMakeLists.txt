@@ -38,6 +38,8 @@ add_executable(apmw
   src/main_window/main_window.ui
   src/utils/cat/cat.cc
   src/utils/cat/cat.h
+    src/backend/base_system_info/base_system_info.cc
+    src/backend/base_system_info/base_system_info.h
 )
 
 target_include_directories(apmw PRIVATE
