@@ -48,4 +48,6 @@ target_link_libraries(apmw
   Qt::Core
   Qt::Gui
   Qt::Widgets
+  absl::log
+  absl::strings
 )

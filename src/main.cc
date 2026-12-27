@@ -17,12 +17,14 @@
  */
 
 #include <QApplication>
-#include <QPushButton>
+
+#include "src/main_window/main_window.h"
 
 int main(int argc, char* argv[]) {
   QApplication a(argc, argv);
-  QPushButton button("Hello world!", nullptr);
-  button.resize(200, 100);
-  button.show();
+
+  auto* main_window = new apmw::frontend::MainWindow();
+  main_window->show();
+
   return QApplication::exec();
 }

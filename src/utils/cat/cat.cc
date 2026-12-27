@@ -20,6 +20,9 @@
 #include <QIODevice>
 #include <QTextStream>
 
+#include <absl/log/log.h>
+#include <absl/strings/str_cat.h>
+
 #include "src/utils/cat/cat.h"
 
 namespace apmw {
@@ -28,16 +31,21 @@ namespace utils {
 QStringList Cat::CatFile(const QString& path) {
   QStringList result_gen;
   if (path.isEmpty()) {
+    LOG(ERROR) << "You have entered an empty path, so file opening failed.";
     return result_gen;
   }
 
   if (!QFileInfo::exists(path)) {
+    LOG(ERROR) << absl::StrCat("Error opening file '", path.toStdString(),
+                          "' due to the file you asked does not exists.");
     return result_gen;
   }
 
   QFile target_file(path);
   if (!target_file.open(QIODevice::ReadOnly | QIODevice::Text)) {
-    // target_file.errorString();
+    LOG(ERROR) << absl::StrCat("Error opening file '", path.toStdString(),
+                          "'. The backend returns that: ",
+                          target_file.errorString().toStdString());
     return result_gen;
   }
 
@@ -47,6 +55,8 @@ QStringList Cat::CatFile(const QString& path) {
     result_gen.append(cur_line);
   }
 
+  LOG(INFO) << absl::StrCat("Successfully read file '", path.toStdString(),
+                       "'!");
   return result_gen;
 }
 
