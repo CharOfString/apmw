@@ -1,0 +1,23 @@
+OPEN SOURCE SOFTWARE NOTICE
+Please note we provide an open source software notice for the third party open
+source software along with this software and/or this software component (in the
+following just “this SOFTWARE”). The open source software licenses are granted
+by the respective right holders.
+Warranty Disclaimer
+THE OPEN SOURCE SOFTWARE IN THIS PRODUCT IS DISTRIBUTED IN THE HOPE THAT IT
+WILL BE USEFUL, BUT WITHOUT ANY WARRANTY, WITHOUT EVEN THE IMPLIED WARRANTY OF
+MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE. SEE THE APPLICABLE
+LICENSES FOR MORE DETAILS.
+Copyright Notice and License Texts
+
+------------------------------------------------------------------------
+Software: Abseil
+Files: lib/abseil-cpp/*
+Copyright: 2026 Google LLC
+License: Apache-2.0
+Upstream: https://github.com/abseil/abseil-cpp
+Revision: 2065f4ded0558c6f89fee67c8e5228feb4eb960e
+
+The source distribution includes the upstream license text in
+lib/abseil-cpp/LICENSE and retains the upstream file headers
+and per-language LICENSE files.

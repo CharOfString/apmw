@@ -1,0 +1,2 @@
+# Exclude vendored libraries from language statistics
+lib/abseil-cpp/* linguist-vendored

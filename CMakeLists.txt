@@ -29,6 +29,8 @@ find_package(Qt6 COMPONENTS
   Widgets
   REQUIRED)
 
+include(cmake/handle_abseil.cmake)
+
 add_executable(apmw
   src/main.cc
   src/main_window/main_window.cpp
